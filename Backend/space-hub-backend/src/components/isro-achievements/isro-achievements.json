@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_isro_achievements_isro_achievements",
+  "info": {
+    "displayName": "ISROAchievements"
+  },
+  "options": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "Subcontent": {
+      "type": "blocks"
+    },
+    "AchievementsHeader": {
+      "type": "string"
+    },
+    "AchievementsSubContent": {
+      "type": "blocks"
+    },
+    "AchievementsStatus": {
+      "type": "string"
+    },
+    "AchievementsLists": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

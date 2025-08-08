@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_article_articles",
+  "info": {
+    "displayName": "Article"
+  },
+  "options": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "Content": {
+      "type": "blocks"
+    },
+    "SubContent": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

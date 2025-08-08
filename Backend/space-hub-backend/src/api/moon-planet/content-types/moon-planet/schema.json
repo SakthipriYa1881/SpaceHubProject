@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "moon_planets",
+  "info": {
+    "singularName": "moon-planet",
+    "pluralName": "moon-planets",
+    "displayName": "Moon planet"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Home": {
+      "type": "component",
+      "component": "home.home",
+      "repeatable": true
+    },
+    "About": {
+      "type": "component",
+      "component": "about.about",
+      "repeatable": true
+    },
+    "ISROAchievements": {
+      "type": "component",
+      "component": "isro-achievements.isro-achievements",
+      "repeatable": true
+    },
+    "Gallery": {
+      "type": "component",
+      "component": "gallery.gallery",
+      "repeatable": true
+    },
+    "Article": {
+      "type": "component",
+      "component": "article.article",
+      "repeatable": true
+    }
+  }
+}
